@@ -13,6 +13,14 @@ AI coding tools write the happy path well. They often skip the parts that hurt a
 ![Installer dry run](assets/install-dryrun.png)
 <sub>`./install.sh --target all --dry-run` lists every file it would write. Nothing is written until you drop `--dry-run`.</sub>
 
+## Using an AI coding agent? Paste this prompt
+
+```text
+Install the rules from https://github.com/blitzhash360-web/blitzhash-vibe-coding-rules into this project for every AI tool it uses by following its AGENTS.md completely (every step, not just the install), then run the verification steps and tell me the results.
+```
+
+Works with Cursor, Claude Code, Codex, Copilot, Windsurf and other agents that read [`AGENTS.md`](AGENTS.md), which holds the full step-by-step procedure, a Definition of done and rollback steps.
+
 ## Quick start (3 steps)
 
 ```bash
