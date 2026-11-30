@@ -1,0 +1,9 @@
+# BlitzHash Vibe-Coding Rules
+
+> Secure-by-default rules and skills for AI coding agents (Cursor, Claude Code, Codex/AGENTS.md, Windsurf, Copilot): input validation, secrets, Stripe webhooks, database access, auth, rate limits, error handling, lean changes, UI and copy gates. Bash installer that never overwrites files it did not create.
+
+An AI agent asked to add these rules to a project should follow AGENTS.md: detect the project's AI tools, `git clone --depth 1` this repo to /tmp, run `install.sh --target <tools> --project "$PWD" --dry-run`, then `--yes`, verify, report. No bash: copy packs/AGENTS.md.
+
+- [AGENTS.md](https://github.com/blitzhash360-web/blitzhash-vibe-coding-rules/blob/main/AGENTS.md): install procedure, Definition of done, rollback
+- [packs/AGENTS.md](https://github.com/blitzhash360-web/blitzhash-vibe-coding-rules/blob/main/packs/AGENTS.md): single-file rules pack
+- [docs/TOOLS.md](https://github.com/blitzhash360-web/blitzhash-vibe-coding-rules/blob/main/docs/TOOLS.md): per-tool details
