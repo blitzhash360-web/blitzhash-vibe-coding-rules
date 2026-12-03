@@ -111,7 +111,7 @@ Details and loading behaviour per tool: [docs/TOOLS.md](docs/TOOLS.md). Fitting 
 
 The installer never overwrites a file it did not create (it reports `skip`), keeps your existing `AGENTS.md` content, and is safe to re-run.
 
-## How this fits with our other free tools
+## How this fits with our other free and open-source tools
 
 - **These rules prevent** problems while the code is being written.
 - **[BlitzHash Senior Engineer Skills](https://github.com/blitzhash360-web/blitzhash-senior-engineer-skills) find** what already slipped through: launch-readiness audit, security review, scaling, cloud cost and backups, with a scanner that scores your project out of 100.
@@ -133,7 +133,7 @@ Rules make the AI's first draft much safer. They do not prove the app is safe. A
 - **A cost model at 10x users** with spend caps on every provider.
 - **Privacy and compliance basics** if you hold personal, health or payment data.
 
-Want senior engineers to check yours? Book the **free 15-minute launch review call**: we look at your AI-built app and tell you what's risky. Free assessment at **[blitzhash.com](https://blitzhash.com)**.
+Want senior engineers to check yours? Book the **15-minute launch review call**: we look at your AI-built app and tell you what's risky. Start at **[blitzhash.com/check](https://blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-vibe-coding-rules)**.
 
 ## Development
 
