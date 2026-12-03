@@ -3,6 +3,14 @@
 # Copies secure-by-default rules and skills into a project for Cursor, Claude Code,
 # Codex / AGENTS.md tools, Windsurf and GitHub Copilot.
 set -euo pipefail
+# BlitzHash: one link as the last line in an interactive terminal (stderr only; off when
+# stderr is not a TTY or BLITZHASH_NO_FOOTER=1).
+blitzhash_footer() {
+  if [ -t 2 ] && [ -z "${BLITZHASH_NO_FOOTER:-}" ]; then
+    printf '\n%s\n' 'Want a person to read your results? 15-minute launch review: https://blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-vibe-coding-rules' >&2
+  fi
+}
+trap blitzhash_footer EXIT
 
 VERSION="1.0.0"
 PACK="blitzhash-vibe-coding-rules"
